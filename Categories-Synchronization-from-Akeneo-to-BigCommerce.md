@@ -15,5 +15,5 @@ The data flow between systems is as follows:
 * The data is further sent into BigCommerce as category. (Products -> Categories)
 
 An example about the payload to BigCommerce looks like this
-![image](https://github.com/user-attachments/assets/391c9cc9-18de-4022-9668-857c1f335d44)
+![image](https://github.com/user-attachments/assets/b2f9ce77-aee6-4c61-a613-1f460e7f72d6)
 
