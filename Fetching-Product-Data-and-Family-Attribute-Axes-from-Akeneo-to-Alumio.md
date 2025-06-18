@@ -16,4 +16,4 @@ This section will explain how to properly fetch all product data from Akeneo. Th
 4. [Fetching Simple Products from Akeneo](https://github.com/alumio-int/akeneo-bigcommerce-templates/wiki/Fetching-Simple-Products-from-Akeneo) by running the Incoming **"Akeneo - Fetch - Simple products or products without parent"**.
 5. [Fetching Family Attribute Axes from Akeneo](https://github.com/alumio-int/akeneo-bigcommerce-templates/wiki/Fetching-Family-Attribute-Axes-from-Akeneo) by running the Incoming **"Akeneo - Fetch - Families"**.
 
-You can make this at once using scheduler in [Automatic fetch complex product data from Akeneo to Alumio](https://github.com/alumio-int/akeneo-bigcommerce-templates/wiki/Automatic-fetching-product-data-from-Akeneo-to-Alumio).
+You can make this at once using scheduler in [Automatic fetch complex product data and family attribute axes from Akeneo to Alumio](https://github.com/alumio-int/akeneo-bigcommerce-templates/wiki/Automatic-fetching-product-data-and-family-attribute-axes-from-Akeneo-to-Alumio).
