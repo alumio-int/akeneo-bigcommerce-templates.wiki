@@ -9,7 +9,7 @@ The sending in the Outgoing will be processed by the transformer:
 2. BigCommerce - Convert - Category - from Alumio Base Category.
 3. BigCommerce - Check and send - Category.
 
-### BigCommerce - Prepare convert - Category - Parent from Alumio Base Category.
+### BigCommerce - Prepare convert - Category - Parent id from Alumio Base Category.
   * This transformer will check the parent and map it into BigCommerce id.
 
 ### BigCommerce - Convert - Category - from Alumio Base Category.
