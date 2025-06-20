@@ -14,7 +14,7 @@
 ### Fetching Product Data and Family Attribute Axes from Akeneo to Alumio
 * [Introduction](https://github.com/alumio-int/akeneo-bigcommerce-templates/wiki/Fetching-Product-Data-and-Family-Attribute-Axes-from-Akeneo-to-Alumio)
 * [Fetching variants of Product from Akeneo](https://github.com/alumio-int/akeneo-bigcommerce-templates/wiki/Fetching-variants-of-Product-from-Akeneo)
-* [Fetch parent Product Model from Akeneo](https://github.com/alumio-int/akeneo-bigcommerce-templates/wiki/Fetching-parent-Product-Model-from-Akeneo)
+* [Fetching parent Product Model from Akeneo](https://github.com/alumio-int/akeneo-bigcommerce-templates/wiki/Fetching-parent-Product-Model-from-Akeneo)
 * [Fetching children Product Model from Akeneo](https://github.com/alumio-int/akeneo-bigcommerce-templates/wiki/Fetching-children-Product-Model-from-Akeneo)
 * [Fetching Simple Products from Akeneo](https://github.com/alumio-int/akeneo-bigcommerce-templates/wiki/Fetching-Simple-Products-from-Akeneo) 
 * [Fetching Family Attribute Axes from Akeneo](https://github.com/alumio-int/akeneo-bigcommerce-templates/wiki/Fetching-Family-Attribute-Axes-from-Akeneo)
