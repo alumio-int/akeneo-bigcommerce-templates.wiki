@@ -17,6 +17,6 @@ The sending in the Outgoing will be processed by the transformer:
 
 ### BigCommerce - Check and send - Category.
   * This transformer will check current BigCommerce id from previous iteration of this transformer to determine either we need to create or update the category in the BigCommerce System.
-  * Example of creation the will look like this
+  * Example of creation payload will look like this
 
 <img width="361" alt="image" src="https://github.com/user-attachments/assets/83b9a2d0-5efe-4dcb-8243-5847ef8c7bbd" />
